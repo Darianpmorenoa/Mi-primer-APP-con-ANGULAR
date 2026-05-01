@@ -1,0 +1,184 @@
+.area-contador {
+  position: relative; /* Esto es como ponerle una cerca al número */
+  display: inline-block;
+  margin: 20px 0;
+}
+
+/* ESTE ES TU NÚMERO A UN LADITO */
+.badge-conteo {
+  position: absolute;
+  bottom: 10px;    /* 10px desde abajo */
+  right: -10px;    /* Se sale un poquito a la derecha */
+  background-color: #ff4d4d;
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; /* Lo hace circular */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  border: 3px solid white;
+  pointer-events: none; /* Para que si tocas el número, el clic pase al plato */
+}
+.plato-principal {
+  background: #fff0f0;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 5px solid #ff4d4d;
+  cursor: pointer;
+  font-size: 4rem;
+  transition: 0.2s;
+}
+/* Animación cuando sumas */
+.plato-principal:active { transform: scale(0.9); }
+
+.plato-principal:active { transform: scale(0.95); }
+
+.emoji-sushi { font-size: 4rem; }
+
+.api-container {
+  margin-top: 30px;
+  width: 100%;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.tabla-scroll {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.alerta-salmon {
+  color: #d9534f;
+  font-weight: bold;
+  font-size: 0.9rem;
+  animation: vibrar 0.3s infinite; /* Para que llame la atención */
+  text-align: center;
+  padding: 0 10px;
+}
+
+@keyframes vibrar {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(1deg); }
+  75% { transform: rotate(-1deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.btn-terminar {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.btn-terminar:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.grupo-botones {
+  width: 100%;
+  max-width: 250px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.btn-reset {
+  margin-top: 20px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.api-container {
+  margin-top: 30px;
+  width: 100%;
+  background: #fdfdfd;
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px dashed #ccc;
+}
+
+.tabla-scroll {
+  max-height: 250px;
+  overflow-y: auto; /* Permite hacer scroll si hay muchas filas */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #f2f2f2;
+  text-align: left;
+  padding: 8px;
+  font-size: 0.8rem;
+}
+
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+/* 🚨 MAGIA RESPONSIVE: Media Queries */
+@media (max-width: 600px) {
+  .contenedor {
+    margin: 10px;
+    padding: 15px;
+    width: 95%; /* Ocupa casi todo el ancho */
+  }
+
+  .plato-principal {
+    width: 200px; /* Un poco más pequeño para que quepa todo */
+    height: 200px;
+    padding: 20px;
+  }
+
+  .emoji-sushi {
+    font-size: 3rem;
+  }
+
+  .numero {
+    font-size: 3.5rem;
+  }
+
+  /* Hacemos que la tabla sea más fácil de leer en móvil */
+  table {
+    font-size: 0.8rem;
+  }
+
+  th, td {
+    padding: 8px 4px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}
